@@ -5,6 +5,6 @@ starlette==1.7.0
 uvicorn==0.54.0
 python-multipart==0.0.32
 argon2-cffi==25.1.0
-bcrypt==5.0.0
+bcrypt==5.1.0
 PyJWT[crypto]==2.15.1
 cryptography==50.0.2
